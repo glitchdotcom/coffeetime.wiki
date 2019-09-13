@@ -8,7 +8,7 @@
     2. Under **Slash Commands**: Click "Create New Command", then add:
   
         1. Command: /coffeetime
-        2. Request URL: <your app name>.glitch.me/slack/receive
+        2. Request URL: YOUR_APP_NAME.glitch.me/slack/receive
         3. Short description: "Summons CoffeeTime"
         4. Usage hint: "subscribe, unsubscribe, help"
   
